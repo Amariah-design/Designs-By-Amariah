@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>empathy</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+          crossorigin="anonymous">
+</head>
+<body>
+   <body>
+<body>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="https://rubyshaibu00.wixsite.com/mysite">Rubyrants</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-link active" aria-current="page" href="https://rubyshaibu00.wixsite.com/mysite">Home</a>
+        <a class="nav-link" href="https://rubyshaibu00.wixsite.com/mysite">Blog</a>
+        <a class="nav-link" href="https://rubyshaibu00.wixsite.com/mysite">subscribe</a>
+        <a class="nav-link" href="https://rubyshaibu00.wixsite.com/mysite">Contact</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<hr style="color:white"/>
+<nav class="navbar" style="background-color: black;">
+  <div class="container-fluid">
+    <a class="navbar-brand text-white">post</a>
+    <form class="d-flex" role="search">
+      <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+      <button class="btn btn-outline-light" type="submit">Search</button>
+    </form>
+  </div>
+</nav>
+<img src="/static/dt.jpg" width="400px" style="image-align:center">
+
+<section id="main">
+  <header class="d-flex align-items-center">
+    <span class="avatar d-flex align-items-center">
+      <img src="/static/image/sea.jpg" alt="" style="width: 60px; height: 60px; border-radius: 50%; margin-right: 10px;">
+      <div>
+        <div class="d-flex align-items-center">
+          <strong>Kwinmoda Ruby</strong>
+          <!-- Dropdown -->
+          <div class="dropdown ms-2">
+            <button class="btn btn-sm btn-light" type="button" data-bs-toggle="dropdown" aria-expanded="false" style="border: none;">
+              <i class="bi bi-three-dots-vertical"></i>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="#">Share</a></li>
+            </ul>
+          </div>
+            </div>
+        <small class="text-muted"> Aug 4 . 1 min read</small>
+      </div>
+    </span>
+  </header>
+</section>
+
+<hr style="color:white"/>
+<a href="{{url_for('decades')}}"><h2 style="color:black; font-weight:bold;">empathy</h2></a>
+<h6 style="color:black">
+ TOO many people today present a verisimilitude of empathy and call it a day.
+    Too many of us assume saying 'sorry'  and topping it off with a prayer is doing our part to be sympathetic.
+
+    if this isn't it.
+    What then is Empathy?
+
+    Empathy means you meet them in the dark to bring them into the light.
+</h6>
+<div class="d-flex align-items-center mt-3">
+  <span class="me-4">
+    <i class="bi bi-eye" id="viewIcon1" style="font-size: 1.3rem; cursor: pointer;"></i>
+    <span id="viewCount1">0</span>
+  </span>
+  <span class="me-4">
+    <i class="bi bi-chat" id="commentIcon1" style="font-size: 1.3rem; cursor: pointer;"></i>
+    <span id="commentCount1">Comment</span>
+  </span>
+  <span>
+    <i class="bi bi-heart" id="likeIcon1" style="font-size: 1.5rem; color: red; cursor: pointer;"></i>
+  </span>
+</div>
+<hr/>
+</body>
+</html>

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>rubYshaibu00</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+          crossorigin="anonymous">
+  <style>
+    #main .avatar img {
+				display: center;
+				margin: 0 auto;
+				border-radius: 100%;
+				width: 50px;
+				height: 50px;
+				box-shadow: 0 0 0 1.5em #ffffff;
+                }
+  </style>
+
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="https://rubyshaibu00.wixsite.com/mysite">Rubyrants</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-link active" aria-current="page" href="https://rubyshaibu00.wixsite.com/mysite">Home</a>
+        <a class="nav-link" href="https://rubyshaibu00.wixsite.com/mysite">Blog</a>
+        <a class="nav-link" href="https://rubyshaibu00.wixsite.com/mysite">subscribe</a>
+        <a class="nav-link" href="https://rubyshaibu00.wixsite.com/mysite">Contact</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<div class="position-relative">
+  <img src="./static/image/room.jpg" class="img-fluid" alt="...">
+  <div class="position-absolute top-50 start-0 translate-middle-y text-white fw-bold">
+    <h1 class="mb-0">Welcome to</h1>
+    <h1> RubyRants Site</h1>
+    <h3>Naturally Curious</h3>
+  </div>
+</div>
+
+<hr style="color:white"/>
+<nav class="navbar" style="background-color: black;">
+  <div class="container-fluid">
+    <a class="navbar-brand text-white">HOME</a>
+    <form class="d-flex" role="search">
+      <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+      <button class="btn btn-outline-light" type="submit">Search</button>
+    </form>
+  </div>
+</nav>
+<hr/>
+
+<section id="main">
+  <header class="d-flex align-items-center">
+    <span class="avatar d-flex align-items-center">
+      <img src="/static/image/sea.jpg" alt="" style="width: 60px; height: 60px; border-radius: 50%; margin-right: 10px;">
+      <div>
+        <div class="d-flex align-items-center">
+          <strong>Kwinmoda Ruby</strong>
+          <!-- Dropdown -->
+          <div class="dropdown ms-2">
+            <button class="btn btn-sm btn-light" type="button" data-bs-toggle="dropdown" aria-expanded="false" style="border: none;">
+              <i class="bi bi-three-dots-vertical"></i>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="#">Share</a></li>
+            </ul>
+          </div>
+        </div>
+        <small class="text-muted"> Jun 8 . 2 min read</small>
+      </div>
+    </span>
+  </header>
+</section>
+
+<hr style="color:white"/>
+ <a href="{{url_for('action')}}"><h2 style="color:black; font-weight:bold;">Action!!</h2>
+<h6 style="color:black">
+  By nature, most humans are confrontational,
+  they speak out when they feel or sense something
+  wrong abo...
+</h6>
+<hr style="color:white"/>
+<!-- Icons Row -->
+<div class="d-flex align-items-center ">
+  <div>
+    <!-- Viewers -->
+    <span class="me-4">
+      <i class="bi bi-eye" id="viewIcon" style="font-size: 1.1rem; cursor: pointer;"></i>
+      <span id="viewCount">0</span>
+    </span>
+
+    <!-- Comments -->
+     <span class="me-4">
+      <i class="bi bi-chat" id="commentIcon" style="font-size: 1.1rem; cursor: pointer;"></i>
+      <span id="commentCount">Comment</span>
+    </span>
+  </div>
+
+  <!-- Likes (Heart) -->
+  <span>
+    <i class="bi bi-heart" id="likeIcon" style="font-size: 1.0rem; color: red; cursor: pointer;"></i>
+  </span>
+</div>
+
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+<!-- JavaScript for Interaction -->
+<script>
+  // View counter (simulated)
+  let views = 0;
+  const viewCount = document.getElementById('viewCount');
+  window.addEventListener('load', () => {
+    views++;
+    viewCount.textContent = views;
+  });
+
+  // Comment icon click
+  const commentIcon = document.getElementById('commentIcon');
+  commentIcon.addEventListener('click', () => {
+    const comment = prompt("Enter your comment:");
+    if (comment) {
+      alert("Your comment was added: " + comment);
+    }
+  });
+
+  // Like toggle
+  const likeIcon = document.getElementById('likeIcon');
+  let liked = false;
+  likeIcon.addEventListener('click', () => {
+    liked = !liked;
+    likeIcon.className = liked ? 'bi bi-heart-fill' : 'bi bi-heart';
+  });
+</script>
+<hr/>
+
+<section id="main3">
+  <header class="d-flex align-items-center">
+    <span class="avatar d-flex align-items-center">
+      <img src="/static/image/sea.jpg" alt="" style="width: 60px; height: 60px; border-radius: 50%; margin-right: 10px;">
+       <div>
+        <div class="d-flex align-items-center">
+          <strong>Kwinmoda Ruby</strong>
+          <!-- Dropdown -->
+          <div class="dropdown ms-2">
+            <button class="btn btn-sm btn-light" type="button" data-bs-toggle="dropdown" aria-expanded="false" style="border: none;">
+              <i class="bi bi-three-dots-vertical"></i>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="#">Share</a></li>
+            </ul>
+          </div>
+        </div>
+        <small class="text-muted"> Feb 17 . 1 min read</small>
+      </div>
+    </span>
+  </header>
+</section>
+<hr style="color:white"/>
+<a href="{{url_for('decades')}}"><h2 style="color:black; font-weight:bold;">3 decades in...</h2></a>
+<h6 style="color:black">
+   I came across a quote that said: " You can seem like a millionare to one person and a homeless person and a homeless
+  person to the next. The ants...
+</h6>
+<div class="d-flex align-items-center mt-3">
+  <span class="me-4">
+    <i class="bi bi-eye" id="viewIcon1" style="font-size: 1.3rem; cursor: pointer;"></i>
+    <span id="viewCount1">0</span>
+  </span>
+  <span class="me-4">
+    <i class="bi bi-chat" id="commentIcon1" style="font-size: 1.3rem; cursor: pointer;"></i>
+    <span id="commentCount1">Comment</span>
+  </span>
+  <span>
+    <i class="bi bi-heart" id="likeIcon1" style="font-size: 1.5rem; color: red; cursor: pointer;"></i>
+  </span>
+</div>
+<hr/>
+<!-- Repeat same pattern for 8 posts -->
+<section id="main2">
+  <header class="d-flex align-items-center">
+    <span class="avatar d-flex align-items-center">
+      <img src="/static/image/sea.jpg" alt="" style="width: 60px; height: 60px; border-radius: 50%; margin-right: 10px;">
+      <div>
+        <div class="d-flex align-items-center">
+          <strong>Kwinmoda Ruby</strong>
+          <!-- Dropdown -->
+          <div class="dropdown ms-2">
+            <button class="btn btn-sm btn-light" type="button" data-bs-toggle="dropdown" aria-expanded="false" style="border: none;">
+              <i class="bi bi-three-dots-vertical"></i>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="#">Share</a></li>
+
+            </ul>
+          </div>
+        </div>
+        <small class="text-muted"> Aug 4 . 1 min read</small>
+      </div>
+    </span>
+  </header>
+</section>
+
+<hr style="color:white"/>
+<a href="{{url_for('empathy')}}"> <h2 style="color:black; font-weight:bold;">Empathy</h2></a>
+<h6 style="color:black">
+  Too many people today present a verisimilitude of empathy and call it a day
+  too many of us assume saying 'sorry' a...
+</h6>
+<div class="d-flex align-items-center mt-3">
+  <span class="me-4">
+    <i class="bi bi-eye" id="viewIcon2" style="font-size: 1.3rem; cursor: pointer;"></i>
+    <span id="viewCount2">0</span>
+  </span>
+  <span class="me-4">
+    <i class="bi bi-chat" id="commentIcon2" style="font-size: 1.3rem; cursor: pointer;"></i>
+    <span id="commentCount2">Comment</span>
+  </span>
+  <span>
+    <i class="bi bi-heart" id="likeIcon2" style="font-size: 1.5rem; color: red; cursor: pointer;"></i>
+  </span>
+</div>
+<hr/>
+
+<!-- Post 4 -->
+<section id="main5">
+  <header class="d-flex align-items-center">
+    <span class="avatar d-flex align-items-center">
+      <img src="/static/image/sea.jpg" alt="" style="width: 60px; height: 60px; border-radius: 50%; margin-right: 10px;">
+       <div>
+        <div class="d-flex align-items-center">
+          <strong>Kwinmoda Ruby</strong>
+          <!-- Dropdown -->
+          <div class="dropdown ms-2">
+            <button class="btn btn-sm btn-light" type="button" data-bs-toggle="dropdown" aria-expanded="false" style="border: none;">
+              <i class="bi bi-three-dots-vertical"></i>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="#">Share</a></li>
+            </ul>
+          </div>
+        </div>
+        <small class="text-muted"> May 26, 2024 . 1 min read</small>
+      </div>
+    </span>
+  </header>
+</section>
+<hr style="color:white"/>
+<a href="{{url_for('uncoupled')}}"><h2 style="color:black; font-weight:bold;">Un-coupled.</h2></a>
+<h6 style="color:black">I am quite good at relationships.But I'm great at friendships.My
+friends are aware that i'll go to the end of the earth for... </h6>
+<div class="d-flex align-items-center mt-3">
+  <span class="me-4">
+    <i class="bi bi-eye" id="viewIcon4" style="font-size: 1.3rem; cursor: pointer;"></i>
+    <span id="viewCount4">0</span>
+  </span>
+  <span class="me-4">
+    <i class="bi bi-chat" id="commentIcon4" style="font-size: 1.3rem; cursor: pointer;"></i>
+    <span id="commentCount4">Comment</span>
+  </span>
+  <span>
+    <i class="bi bi-heart" id="likeIcon4" style="font-size: 1.5rem; color: red; cursor: pointer;"></i>
+  </span>
+</div>
+<hr/>
+<!-- Post 5 -->
+<section id="main6">
+  <header class="d-flex align-items-center">
+    <span class="avatar d-flex align-items-center">
+      <img src="/static/image/sea.jpg" alt="" style="width: 60px; height: 60px; border-radius: 50%; margin-right: 10px;">
+       <div>
+        <div class="d-flex align-items-center">
+          <strong>Kwinmoda Ruby</strong>
+          <!-- Dropdown -->
+          <div class="dropdown ms-2">
+            <button class="btn btn-sm btn-light" type="button" data-bs-toggle="dropdown" aria-expanded="false" style="border: none;">
+              <i class="bi bi-three-dots-vertical"></i>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="#">Share</a></li>
+            </ul>
+          </div>
+        </div>
+        <small class="text-muted"> Apr . 2 min read</small>
+      </div>
+    </span>
+  </header>
+</section>
+<hr style="color:white"/>
+<a href="{{url_for('perception')}}"><h2 style="color:black; font-weight:bold;">Perception</h2></a>
+<h6 style="color:black">I recently realised that most people's perception of me is so
+   vastly different from the reality that it's amazing.Quite recent...</h6>
+<div class="d-flex align-items-center mt-3">
+  <span class="me-4">
+    <i class="bi bi-eye" id="viewIcon5" style="font-size: 1.3rem; cursor: pointer;"></i>
+    <span id="viewCount5">0</span>
+  </span>
+  <span class="me-4">
+    <i class="bi bi-chat" id="commentIcon5" style="font-size: 1.3rem; cursor: pointer;"></i>
+    <span id="commentCount5">Comment</span>
+  </span>
+  <span>
+    <i class="bi bi-heart" id="likeIcon5" style="font-size: 1.5rem; color: red; cursor: pointer;"></i>
+  </span>
+</div>
+<hr/>
+
+
+<script>
+  // Loop through 5 posts
+  for (let i = 1; i <= 5; i++) {
+    // Views
+    let views = 0;
+    const viewCount = document.getElementById(`viewCount${i}`);
+    window.addEventListener('load', () => {
+      views++;
+      viewCount.textContent = views;
+    });
+
+    // Comments
+    const commentIcon = document.getElementById(`commentIcon${i}`);
+    commentIcon.addEventListener('click', () => {
+      const comment = prompt(`Enter your comment for post ${i}:`);
+      if (comment) alert(`Your comment on post ${i}: ${comment}`);
+    });
+
+    // Likes
+    const likeIcon = document.getElementById(`likeIcon${i}`);
+    let liked = false;
+    likeIcon.addEventListener('click', () => {
+      liked = !liked;
+      likeIcon.className = liked ? 'bi bi-heart-fill' : 'bi bi-heart';
+    });
+  }
+</script>
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+ </body>
+</html>
